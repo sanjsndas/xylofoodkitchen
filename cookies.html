@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Xylo Food Kitchen | Cookies Policy – Golden Bites & Data Transparency</title>
+    <meta name="description" content="Learn how Xylo Food Kitchen uses cookies and similar technologies to enhance your experience. Manage your preferences, understand analytics, and enjoy our golden recipes with full transparency.">
+    <meta name="keywords" content="cookies policy, Xylo Food Kitchen, cookie consent, GDPR cookies, tracking technologies, golden recipes privacy">
+    <meta name="author" content="Xylo Food Kitchen">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Poppins', system-ui, -apple-system, 'Roboto', sans-serif;
+            background: #fffef7;
+            color: #2c2b26;
+            line-height: 1.5;
+        }
+
+        /* Yellow Theme Core - same as privacy page */
+        :root {
+            --sunny: #FFD966;
+            --mustard: #E0A800;
+            --butter: #FFF3BF;
+            --deep-yellow: #F5B041;
+            --honey: #F39C12;
+            --warm-gray: #4a4a44;
+            --cream: #FFF8E7;
+        }
+
+        /* Header & Navigation */
+        .top-bar {
+            background: var(--sunny);
+            padding: 1rem 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 4px solid var(--mustard);
+        }
+
+        .logo h1 {
+            font-size: 1.8rem;
+            letter-spacing: -0.5px;
+            font-weight: 800;
+            color: #3b2a1f;
+        }
+
+        .logo p {
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: #5a3e1f;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 1.8rem;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #2c2b26;
+            transition: 0.2s;
+            border-bottom: 2px solid transparent;
+            padding-bottom: 4px;
+        }
+
+        nav a:hover {
+            border-bottom-color: #a55800;
+            color: #a55800;
+        }
+
+        /* Hero Cookies specific */
+        .hero-cookies {
+            background: linear-gradient(135deg, #FFE2A4 0%, #F9D77E 100%);
+            padding: 2rem 2rem;
+            text-align: center;
+            border-bottom: 1px solid #f0d87a;
+        }
+
+        .hero-cookies h2 {
+            font-size: 2.3rem;
+            font-weight: 800;
+            color: #4a2e0e;
+        }
+
+        .hero-cookies p {
+            font-size: 1rem;
+            max-width: 780px;
+            margin: 0.8rem auto;
+            color: #5a431c;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        /* cookie consent simulation banner (just informational) */
+        .cookie-consent-demo {
+            background: #2c2b26;
+            color: #FFEAA7;
+            border-radius: 60px;
+            padding: 0.8rem 1.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .cookie-consent-demo p {
+            margin: 0;
+            font-size: 0.9rem;
+        }
+        .btn-cookie {
+            background: var(--mustard);
+            border: none;
+            padding: 0.4rem 1.2rem;
+            border-radius: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+            color: #2c2b26;
+        }
+        .btn-cookie:hover {
+            background: #ca9a1f;
+            transform: scale(0.97);
+        }
+
+        /* main cookie policy card */
+        .privacy-card {
+            background: white;
+            border-radius: 42px;
+            padding: 2rem 2.2rem;
+            box-shadow: 0 20px 35px rgba(0, 0, 0, 0.05);
+            border: 1px solid #ffe1a0;
+            margin-bottom: 2rem;
+        }
+
+        .privacy-card h3 {
+            font-size: 1.7rem;
+            color: #b95f00;
+            border-left: 6px solid var(--mustard);
+            padding-left: 1rem;
+            margin: 1.5rem 0 1rem;
+        }
+
+        .privacy-card h3:first-of-type {
+            margin-top: 0;
+        }
+
+        .privacy-card h4 {
+            font-size: 1.2rem;
+            margin: 1.2rem 0 0.4rem;
+            color: #c26f1a;
+        }
+
+        .privacy-card p, .privacy-card li {
+            color: #2f2e2a;
+            margin-bottom: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .privacy-card ul, .privacy-card ol {
+            margin: 0.7rem 0 1.2rem 2rem;
+        }
+
+        .privacy-card li {
+            margin-bottom: 0.4rem;
+        }
+
+        .highlight-gold {
+            background: #FFF3BF;
+            padding: 1.2rem;
+            border-radius: 28px;
+            margin: 1.5rem 0;
+            border-left: 4px solid var(--honey);
+        }
+
+        .badge-privacy {
+            display: inline-block;
+            background: var(--butter);
+            border-radius: 60px;
+            padding: 0.2rem 1rem;
+            font-size: 0.75rem;
+            font-weight: bold;
+            color: #a5530b;
+            margin-right: 0.6rem;
+        }
+
+        .table-of-contents {
+            background: #FFF9EF;
+            border-radius: 28px;
+            padding: 1rem 1.5rem;
+            margin-bottom: 1.8rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        .table-of-contents a {
+            text-decoration: none;
+            background: white;
+            padding: 0.3rem 1rem;
+            border-radius: 60px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: #b4621a;
+            transition: 0.2s;
+            border: 1px solid #ffe0a3;
+        }
+
+        .table-of-contents a:hover {
+            background: var(--mustard);
+            color: white;
+            border-color: var(--mustard);
+        }
+
+        .cookie-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.2rem 0;
+            background: #fffaf0;
+            border-radius: 24px;
+            overflow: hidden;
+        }
+        .cookie-table th, .cookie-table td {
+            border: 1px solid #ffe0a3;
+            padding: 0.8rem;
+            text-align: left;
+            vertical-align: top;
+        }
+        .cookie-table th {
+            background: #FFE8BF;
+            font-weight: 700;
+            color: #8b4e0e;
+        }
+
+        .last-updated {
+            font-style: italic;
+            text-align: right;
+            margin-top: 2rem;
+            font-size: 0.85rem;
+            border-top: 1px dashed #ffe0a3;
+            padding-top: 1rem;
+        }
+
+        footer {
+            background: #1f1b12;
+            color: #ffecb3;
+            padding: 2rem 2rem 1.5rem;
+            margin-top: 2rem;
+            border-top: 6px solid #F4D03F;
+        }
+
+        .footer-inner {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .address-block {
+            font-style: normal;
+            line-height: 1.6;
+        }
+
+        .address-block strong {
+            color: #FFD966;
+        }
+
+        .copyright {
+            text-align: center;
+            font-size: 0.85rem;
+            margin-top: 1.8rem;
+            opacity: 0.7;
+        }
+
+        @media (max-width: 850px) {
+            .top-bar {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            nav ul {
+                justify-content: center;
+            }
+            .privacy-card {
+                padding: 1.5rem;
+            }
+            .hero-cookies h2 {
+                font-size: 1.8rem;
+            }
+            .cookie-table th, .cookie-table td {
+                padding: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="top-bar">
+        <div class="logo">
+            <h1>🍪 XYLO FOOD KITCHEN</h1>
+            <p>Golden Spices · Sunlit Recipes · 56K+ Words of Flavor</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="terms.html">Terms Of Privacy</a></li>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+                <li><a href="cookies.html">Cookies Policy</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="hero-cookies">
+        <h2>🍪 Golden Bites & Cookie Transparency 🍪</h2>
+        <p>Just like our famous honey-saffron cookies, we believe in clear ingredients — including the digital kind. This Cookies Policy explains what cookies we serve, why we use them, and how you can adjust your preferences. Your journey through our golden recipes should always feel safe and customizable.</p>
+    </div>
+</header>
+
+<main class="container">
+    <!-- interactive demo notice: cookie consent simulation (informational) -->
+    <div class="cookie-consent-demo" id="cookieDemoBanner">
+        <p>🍯 Like our recipes, we value your choice. This site uses functional and analytics cookies. Click "Accept & Taste" to enable optimal experience, or "Spice Settings" to customize.</p>
+        <div>
+            <button class="btn-cookie" id="acceptCookiesBtn">Accept & Taste 🍪</button>
+            <button class="btn-cookie" id="customizeBtn" style="background:#6b4c1c; color:#FFF3BF;">Spice Settings</button>
+        </div>
+    </div>
+    <div id="cookieMessage" style="display:none; background:#E9F7E1; padding:0.5rem 1rem; border-radius:50px; margin-bottom:1.5rem; text-align:center; font-weight:500;"></div>
+
+    <!-- table of contents -->
+    <div class="table-of-contents">
+        <span style="font-weight:600;">🍪 Crumb trail:</span>
+        <a href="#what-are-cookies">What are Cookies?</a>
+        <a href="#cookies-we-use">Cookies We Use</a>
+        <a href="#manage-preferences">Manage Preferences</a>
+        <a href="#third-party">Third-Party Cookies</a>
+        <a href="#consent-control">Your Consent Choices</a>
+        <a href="#updates">Policy Updates</a>
+        <a href="#contact-cookie">Contact</a>
+    </div>
+
+    <div class="privacy-card">
+        <p><span class="badge-privacy">Last Revised</span> <strong>April 22, 2026</strong> — This Cookies Policy is an integral part of Xylo Food Kitchen’s commitment to transparency. It explains the use of cookies, web beacons, and similar tracking technologies when you visit our website (the “Site”). By continuing to browse, you agree to our use of cookies as described, except where you have configured your browser to reject them.</p>
+
+        <!-- 1. What are cookies -->
+        <h3 id="what-are-cookies">🍪 1. What Are Cookies & Golden Crumb Trailers?</h3>
+        <p>Cookies are small text files stored on your device (computer, tablet, or smartphone) when you visit websites. They help remember your actions and preferences (such as language, font size, or your favorite golden recipe category) over a period, so you don’t have to re-enter them each time. Think of them as a sprinkle of cinnamon — small but impactful. We also use similar technologies like local storage and pixel tags to improve our services.</p>
+
+        <div class="highlight-gold">
+            🌟 <strong>The Golden Rule:</strong> We never use cookies to access your personal files or to spy on your activity outside Xylo Food Kitchen. All cookies we deploy are strictly aimed at enhancing your culinary journey.
+        </div>
+
+        <!-- 2. Detailed cookie table -->
+        <h3 id="cookies-we-use">🍯 2. Types of Cookies We Use – Our Recipe Book</h3>
+        <p>Xylo Food Kitchen deploys both first-party and third-party cookies, categorized by purpose. Below you’ll find the full list of cookies active on xylofoodkitchen.com:</p>
+        
+        <table class="cookie-table">
+            <thead>
+                <tr><th>Cookie Name / Category</th><th>Purpose</th><th>Duration</th><th>Type</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>session_id (Essential)</td><td>Maintains your session while navigating between recipe pages and forms; enables workshop booking flows.</td><td>Session</td><td>First-party</td></tr>
+                <tr><td>pref_lang (Functional)</td><td>Remembers your preferred language (English / Spanish) and region for imperial/metric measurements.</td><td>6 months</td><td>First-party</td></tr>
+                <tr><td>golden_favorite (Preference)</td><td>Stores your recently viewed golden recipes or favorite spice blends to personalize content.</td><td>30 days</td><td>First-party</td></tr>
+                <tr><td>_ga (Analytics - anonymized)</td><td>Used by Google Analytics (privacy-friendly mode) to distinguish unique users and count visits, with IP anonymization enabled.</td><td>2 years</td><td>Third-party</td></tr>
+                <tr><td>_gid (Analytics)</td><td>Helps us understand how visitors interact with our workshops and recipe pages, improving content.</td><td>24 hours</td><td>Third-party</td></tr>
+                <tr><td>cookie_consent (Compliance)</td><td>Remembers your cookie preferences so we don’t ask for consent on every visit.</td><td>12 months</td><td>First-party</td></tr>
+                <tr><td>stripe_session (Essential)</td><td>Facilitates secure payment processing for paid workshops (Stripe). No credit card info stored.</td><td>Session</td><td>Third-party</td></tr>
+            </tbody>
+        </table>
+        <p>We also use local storage for non-essential improvements (like theme contrast). No personal data is ever sold to advertisers through these technologies.</p>
+
+        <h3 id="third-party">🌻 3. Third-Party Cookies & Golden Partners</h3>
+        <p>Some cookies are placed by third-party services that appear on our pages:</p>
+        <ul>
+            <li><strong>Google Analytics (anonymized):</strong> We use GA4 with IP masking to analyze traffic trends, popular recipes, and workshop interest. No personal identifiers are shared.</li>
+            <li><strong>Stripe:</strong> For workshop registrations, Stripe may set a session cookie to ensure secure transactions. This cookie is essential and does not track your browsing beyond checkout.</li>
+            <li><strong>YouTube & Vimeo (embedded recipe videos):</strong> If you watch a cooking tutorial embedded on our site, those platforms may set cookies for video playback and statistics. You can disable these by adjusting your cookie preferences.</li>
+        </ul>
+        <p>We do not control third-party cookies; please review their respective privacy policies. However, we only partner with GDPR/CCPA-compliant vendors.</p>
+
+        <h3 id="manage-preferences">⚙️ 4. How To Manage & Disable Cookies (Spice Control)</h3>
+        <p>You have the ultimate control over your cookie jar. You can adjust settings through:</p>
+        <ul>
+            <li><strong>Browser settings:</strong> Most browsers allow you to block or delete cookies (Chrome, Firefox, Safari, Edge). Refer to your browser’s help section.</li>
+            <li><strong>Cookie preference center:</strong> Use the interactive "Spice Settings" button (top banner) to enable/disable non-essential cookies. Your choice is stored for 12 months.</li>
+            <li><strong>Opt-out tools:</strong> For Google Analytics, you can install the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer" style="color:#b4621a;">Google Analytics Opt-out Browser Add-on</a>.</li>
+        </ul>
+        <div class="highlight-gold">
+            🍪 <strong>Important:</strong> Disabling essential cookies may impact website functionality (e.g., forms and checkout may not work). Analytics cookies help us improve golden recipes — but we respect your choice.
+        </div>
+
+        <h3 id="consent-control">✅ 5. Your Consent and Withdrawal</h3>
+        <p>When you first visit Xylo Food Kitchen, we display a cookie consent banner (as shown above). By clicking “Accept & Taste”, you consent to our use of all cookies described in this policy. You can withdraw your consent at any time by:</p>
+        <ul>
+            <li>Clearing cookies via your browser settings.</li>
+            <li>Clicking on the "Revoke Consent" link in our footer (or contacting us).</li>
+            <li>Managing non-essential cookies through the “Spice Settings” button.</li>
+        </ul>
+        <p>We do not use any cookies that require consent before you interact — our essential cookies are strictly necessary for operation. For users in the EU/UK/California, we honor the "Do Not Track" (DNT) signals where possible.</p>
+
+        <h3 id="updates">📅 6. Updates to This Cookies Policy</h3>
+        <p>Xylo Food Kitchen may revise this policy from time to time to reflect changes in technology, regulations, or our operations. Any updates will be posted here with a revised "Last Revised" date. If we make significant changes, we will notify you via a prominent notice on the website or by email (for registered users). Your continued use of the site constitutes acceptance of the revised policy.</p>
+
+        <h3 id="contact-cookie">📬 7. Contact Us About Cookies</h3>
+        <p>Have a question about our digital ingredients? Reach out to our Cookie & Privacy Team:</p>
+        <ul>
+            <li><strong>Email:</strong> privacy@xylofoodkitchen.com (subject: Cookies inquiry)</li>
+            <li><strong>Mail:</strong> Xylo Food Kitchen – Attn: Cookie Officer, 42 Golden Spice Avenue, Yellow Quarter, Austin, Texas 78701, USA</li>
+            <li><strong>Phone:</strong> +1 (512) 883-2349 (ask for Data Protection, Mon–Fri 9am–5pm CST)</li>
+        </ul>
+        <p>We aim to respond within 5 business days for cookie-related matters. For more details on personal data processing, please also refer to our <a href="privacy.html" style="color:#b4621a;">Privacy Policy</a>.</p>
+
+        <div class="last-updated">
+            🍪 Last Cookie Update: April 22, 2026 | Version 1.2 – baked with golden transparency.
+        </div>
+    </div>
+
+    <!-- additional interactive: preference toggle (informational and fun) -->
+    <div style="background: #FFF7E8; border-radius: 30px; padding: 1.2rem; margin-bottom: 2rem; text-align: left;">
+        <h4 style="color:#b4621a; margin-bottom: 0.5rem;">🍪 Your current cookie preference</h4>
+        <p id="prefStatusDisplay" style="font-weight:500;">No preference saved — using default (essential + analytics).</p>
+        <button id="revokeAllNonEssentialBtn" class="btn-cookie" style="background:#c27e2e; margin-top:0.5rem;">🍃 Revoke Non-Essential Cookies</button>
+        <button id="acceptAllAgainBtn" class="btn-cookie" style="background:#E0A800; margin-top:0.5rem;">🍯 Accept All Cookies Again</button>
+        <p style="font-size:0.75rem; margin-top:0.8rem;">* This demonstration shows how preferences could be stored in your browser via localStorage. In a live environment, consent is managed via real cookie consent mechanisms.</p>
+    </div>
+
+    <div style="background: #FFF3BF; border-radius: 28px; padding: 1.2rem 2rem; margin-bottom: 1rem;">
+        <h4 style="color:#b4621a;">🍯 Cookie FAQ – golden bites edition</h4>
+        <details style="margin-bottom: 0.8rem;">
+            <summary>Do Xylo Food Kitchen cookies track me across other websites?</summary>
+            <p>No. We never use cross-site tracking cookies. Our analytics are aggregated and anonymized. We respect your digital kitchen privacy.</p>
+        </details>
+        <details style="margin-bottom: 0.8rem;">
+            <summary>How often do cookies expire?</summary>
+            <p>Session cookies disappear when you close your browser. Persistent cookies (e.g., preference cookies) have durations between 24 hours and 2 years. Our table above shows exact lifespans.</p>
+        </details>
+        <details>
+            <summary>Will disabling cookies affect my workshop registration?</summary>
+            <p>Essential cookies (session_id and stripe_session) are necessary for checkout. If you block all cookies, registration may fail. We recommend accepting essential cookies for full functionality.</p>
+        </details>
+        <p style="margin-top: 1rem; font-size:0.85rem;">✨ Xylo Food Kitchen — where every cookie is baked with respect for your privacy and our love for turmeric.</p>
+    </div>
+</main>
+
+<footer>
+    <div class="footer-inner">
+        <div class="address-block">
+            <strong>📍 Xylo Food Kitchen (HQ)</strong><br>
+            42 Golden Spice Avenue, Yellow Quarter,<br>
+            Austin, Texas 78701, USA<br>
+            📞 +1 (512) 883-2349<br>
+            ✉️ hello@xylofoodkitchen.com
+        </div>
+        <div class="address-block">
+            <strong>🍽️ Hours:</strong><br>
+            Mon-Fri: 9am - 8pm (CST)<br>
+            Sat: 10am - 4pm | Sun: Closed<br>
+            Cooking workshops by appointment.
+        </div>
+        <div class="address-block">
+            <strong>🌐 Social & Legal:</strong><br>
+            IG: @xylofoodkitchen<br>
+            Privacy inquiries: privacy@xylofoodkitchen.com
+        </div>
+    </div>
+    <div class="copyright">
+        © 2026 Xylo Food Kitchen — All content, recipes, and words are original. Golden transparency since day one. | <a href="#" style="color:#FFD966;">Back to top</a> | <a href="privacy.html" style="color:#FFD966;">Privacy Policy</a> | <a href="cookies.html" style="color:#FFD966;">Cookies Policy</a>
+    </div>
+</footer>
+
+<script>
+    // Interactive demo: simulating cookie consent preference using localStorage for educational UX
+    const prefStatusSpan = document.getElementById('prefStatusDisplay');
+    const acceptBtn = document.getElementById('acceptCookiesBtn');
+    const customizeBtn = document.getElementById('customizeBtn');
+    const revokeBtn = document.getElementById('revokeAllNonEssentialBtn');
+    const acceptAllAgain = document.getElementById('acceptAllAgainBtn');
+    const cookieMsgDiv = document.getElementById('cookieMessage');
+
+    function updatePreferenceDisplay() {
+        const pref = localStorage.getItem('xylo_cookie_consent');
+        if (pref === 'full') {
+            prefStatusSpan.innerText = '✅ Full cookie acceptance (Essential + Analytics + Functional).';
+        } else if (pref === 'essential_only') {
+            prefStatusSpan.innerText = '⚠️ Only essential cookies accepted (no analytics, no preferences).';
+        } else {
+            prefStatusSpan.innerText = '🍪 Default mode: essential and anonymized analytics allowed (no tracking beyond what’s necessary).';
+        }
+    }
+
+    function showMessage(msg, isError = false) {
+        cookieMsgDiv.style.display = 'block';
+        cookieMsgDiv.innerHTML = msg;
+        cookieMsgDiv.style.background = isError ? '#FFE0B5' : '#E9F7E1';
+        setTimeout(() => {
+            cookieMsgDiv.style.display = 'none';
+        }, 3000);
+    }
+
+    // Accept all (full)
+    acceptBtn?.addEventListener('click', () => {
+        localStorage.setItem('xylo_cookie_consent', 'full');
+        updatePreferenceDisplay();
+        showMessage('🍪 Thanks! You have accepted all cookies. Your golden experience is now fully enhanced!');
+        // simulate hide banner? optional but keep banner for clarity.
+    });
+
+    // Customize / essential only
+    customizeBtn?.addEventListener('click', () => {
+        localStorage.setItem('xylo_cookie_consent', 'essential_only');
+        updatePreferenceDisplay();
+        showMessage('🍃 You’ve chosen to disable non-essential cookies (analytics/preferences). Essential cookies remain active for forms & bookings.');
+    });
+
+    revokeBtn?.addEventListener('click', () => {
+        localStorage.setItem('xylo_cookie_consent', 'essential_only');
+        updatePreferenceDisplay();
+        showMessage('🍃 Non-essential cookies revoked. Analytics and preference cookies are now blocked (simulated).');
+    });
+
+    acceptAllAgain?.addEventListener('click', () => {
+        localStorage.setItem('xylo_cookie_consent', 'full');
+        updatePreferenceDisplay();
+        showMessage('🍯 You accepted all cookies again! Enjoy personalized golden recipes & smooth browsing.');
+    });
+
+    // also initialize from any existing pref
+    if(!localStorage.getItem('xylo_cookie_consent')) {
+        localStorage.setItem('xylo_cookie_consent', 'default_analytics'); // similar to default mode
+    }
+    updatePreferenceDisplay();
+
+    // smooth scrolling for TOC
+    document.querySelectorAll('.table-of-contents a').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const hash = this.getAttribute('href');
+            if (hash && hash.startsWith('#')) {
+                e.preventDefault();
+                const target = document.querySelector(hash);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+        });
+    });
+</script>
+</body>
+</html>
